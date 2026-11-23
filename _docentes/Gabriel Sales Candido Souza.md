@@ -20,8 +20,8 @@ disciplinas:
   lom: [LOM3081]
 
 pesquisa:
-  br: [Mecânica computacional de materiais; Mecânica de materiais compósitos; Métodos experimentais em mecânica dos sólidos; Estruturas inteligentes e monitoramento da integridade estrutural; Modelos constitutivos e mecânica do dano; Compósitos de eixo variável e manufatura avançada]
-  en: [Computational mechanics of materials; Mechanics of composite materials; Experimental solid mechanics; Smart structures and structural health monitoring; Constitutive modeling and damage mechanics; Variable-angle tow composites and advanced manufacturing]
+  br: [Mecânica computacional de materiais; Mecânica de materiais compósitos; Métodos experimentais em mecânica dos sólidos; Estruturas inteligentes e monitoramento da integridade estrutural; Modelos constitutivos e mecânica do dano; Compósitos de eixo variável e manufatura avançada; Biomecânica Computacional]
+  en: [Computational mechanics of materials; Mechanics of composite materials; Experimental solid mechanics; Smart structures and structural health monitoring; Constitutive modeling and damage mechanics; Variable-angle tow composites and advanced manufacturing; Computational Biomechanics]
 
 ---
 
